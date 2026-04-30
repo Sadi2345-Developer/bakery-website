@@ -1,0 +1,370 @@
+:root {
+    --text-sub-heading: #E9BD8C;
+    --btn-primary: #933C24;
+    --btn-hover-primary: #83321c;
+    --btn-active-primary: #742f1d;
+}
+
+body {
+    font-family: "Inter";
+}
+
+.h-heading {
+    font-family: "Sansita Swashed";
+}
+
+/* sec-4 */
+.header-section {
+    background-image: url("../images/header.png");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+
+}
+
+@media (max-width: 576px) {
+    .sec4 {
+        font-size: 1.8rem;
+    }
+
+    .imgs-3 img {
+        border-radius: 10px;
+    }
+}
+
+/* sec-4 end */
+.sec3-title {
+    color: var(--btn-primary);
+}
+
+.links {
+    margin-left: 0;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cake-underline {
+    text-decoration: underline;
+    text-decoration-color: brown;
+    text-decoration-thickness: 4px;
+}
+
+.navbar-nav .nav-link {
+    padding-bottom: 5px !important;
+}
+
+.imgs-3 {
+    margin-top: 90px;
+}
+
+.marg-nav {
+    margin-top: 30px;
+}
+
+.navbar {
+    padding-bottom: 0;
+}
+
+.navbar-nav .nav-link {
+    padding-bottom: 10px;
+}
+
+.h-text {
+    color: var(--text-sub-heading);
+    font-family: "Inter";
+    font-size: 1.4rem;
+}
+
+.hh-text {
+    color: var(--text-sub-heading);
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--btn-primary);
+    --bs-btn-border-color: var(--btn-primary);
+
+    --bs-btn-hover-bg: var(--btn-hover-primary);
+    --bs-btn-hover-border-color: var(--btn-hover-primary);
+
+    --bs-btn-active-bg: var(--btn-active-primary);
+    --bs-btn-active-border-color: var(--btn-active-primary);
+
+}
+
+.Learn-More {
+    color: var(--text-sub-heading);
+    text-decoration: none;
+    font-weight: 600;
+
+
+}
+
+.top-p-heading {
+    font-family: "Sansita Swashed";
+    font-size: 3.5rem;
+}
+
+@media(max-width:786px) {
+    .top-p-heading {
+        font-size: 2.8rem;
+    }
+}
+
+@media(max-width:576px) {
+    .top-p-heading {
+        font-size: 2.1rem;
+    }
+}
+
+.product-1 {
+    background-image: url("../images/products/background.png");
+    background-size: cover;
+    margin-top: 1rem;
+}
+
+.product-1 img {
+    height: 220px;
+    width: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 576px) {
+    .product-1 img {
+        height: 180px;
+    }
+}
+
+.product-1 img {
+    height: 300px;
+}
+
+/* sec3  */
+.section-3 {
+    background-image: url("../images/sec3img.png");
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+}
+
+.sec3text1 {
+    font-family: "Sansita Swashed";
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .section-3 {
+        min-height: 320px;
+        padding: 30px 15px;
+    }
+
+    .sec3text1 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-3 {
+        min-height: 280px;
+        padding: 25px 10px;
+    }
+
+    .sec3text1 {
+        font-size: 1.5rem;
+    }
+
+    .section-3 p {
+        font-size: 0.9rem;
+    }
+}
+
+.section-3 div {
+    max-width: 600px;
+}
+
+/* sec 4 */
+.sec4 {
+    font-family: "Sansita Swashed";
+}
+
+/* sec 5 */
+.sec5text {
+    font-family: "Sansita Swashed";
+    font-weight: 600;
+}
+
+.section-5 {
+    background-image: url("../images/sec5img.png");
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+}
+
+@media (max-width: 768px) {
+    .section-5 {
+        min-height: 320px;
+        padding: 30px 15px;
+    }
+
+    .sec5text {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-5 {
+        min-height: 280px;
+        padding: 25px 10px;
+    }
+
+    .sec5text {
+        font-size: 1.5rem;
+    }
+
+    .section-5 p {
+        font-size: 0.9rem;
+    }
+}
+
+.section-5>div {
+    max-width: 600px;
+    margin: auto;
+}
+
+.section-5 p {
+    line-height: 1.6;
+}
+
+@media (max-width: 576px) {
+    .section-5 .btn {
+        padding: 6px 14px;
+        font-size: 0.9rem;
+    }
+}
+
+.section-5 {
+    position: relative;
+    color: white;
+}
+
+.section-5::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.section-5>div {
+    position: relative;
+    z-index: 1;
+}
+
+/* sec 6 */
+.sec6 {
+    font-family: "Sansita Swashed";
+    font-weight: 600;
+}
+
+/* sec 7 */
+.sec7 {
+    background-image: url("../images/sec7img.png");
+    background-size: cover;
+    background-position: center;
+    padding: 20px 0 60px 0;
+}
+
+.sec7 h5 {
+    color: #E9BD8C;
+    margin-bottom: 15px;
+}
+
+.sec7 .navbar {
+    padding-top: 0;
+    margin-top: 0;
+}
+
+.sec7 p,
+.sec7 small {
+    margin: 0;
+    color: white;
+}
+
+.nav-last {
+    margin-left: auto;
+    /* instead of 550px */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.text7 {
+    color: #E9BD8C;
+}
+
+@media (max-width: 576px) {
+    .sec7 {
+        padding: 30px 10px;
+    }
+
+    .sec7 h5 {
+        font-size: 1.2rem;
+    }
+
+    .sec7 p,
+    .sec7 small {
+        font-size: 0.9rem;
+    }
+}
+.sec7 img {
+    max-width: 100%;
+    height: auto;
+}
+.sec7 .row {
+    row-gap: 20px;
+}
+
+/* sec7 end */
+.food-card h6 {
+    font-weight: 600;
+}
+
+.food-card span {
+    font-weight: 600;
+}
+
+/* sec 6 */
+.food-card img {
+    height: 220px;
+    width: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 576px) {
+    .food-card img {
+        height: 180px;
+    }
+
+    .food-card h6,
+    .food-card span {
+        font-size: 0.9rem;
+    }
+}
+
+.food-card {
+    padding: 10px;
+}
+
+
+@media (max-width: 576px) {
+    .sec7 {
+        padding: 30px 10px;
+    }
+
+    .sec7 p,
+    .sec7 small {
+        font-size: 0.9rem;
+    }
+}
